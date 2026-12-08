@@ -73,36 +73,44 @@ Choose R1 = 1kΩ, Rf=10kΩ
 7.	Plot the graph of the input wave versus output wave for any one practical case.
  
 **PIN DIAGRAM:**
+<img width="1600" height="1221" alt="image" src="https://github.com/user-attachments/assets/f314c099-2a6f-4e89-8c32-2946e9540824" />
 
 **INVERTING AMPLIFIER:**
   **CIRCUIT DIAGRAM**
+<img width="1512" height="940" alt="image" src="https://github.com/user-attachments/assets/5fe664db-254f-4782-af47-74b07df0757e" />
 
 
   **MODEL GRAPH:**
 
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/f654bb8b-f4d6-498b-8e03-e199890e44dd" />
 
   **TABULATION:**
- 
+ <img width="1567" height="739" alt="image" src="https://github.com/user-attachments/assets/2e9c9803-4473-44f2-afe6-1223cc0bebc0" />
 
-**MODEL CALCULATION:**
 
 **NON INVERTING AMPLIFIER:**
   **CIRCUIT DIAGRAM**
+<img width="1600" height="1301" alt="image" src="https://github.com/user-attachments/assets/c20462c6-a2c4-46ca-80ca-a996a341adc2" />
 
 
   **MODEL GRAPH:**
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/ad2cd1bb-cf14-413d-803f-d64cc47fc057" />
 
 
   **TABULATION:**
+<img width="1468" height="761" alt="image" src="https://github.com/user-attachments/assets/fd9f087a-0802-4d19-ae14-237064ab4995" />
 
   **DIFFERENTIAL AMPLIFIER:**
   **CIRCUIT DIAGRAM**
+<img width="1600" height="876" alt="image" src="https://github.com/user-attachments/assets/fc742463-3734-4feb-b4c3-2c3008d22639" />
 
 
   **MODEL GRAPH:**
 
+<img width="1294" height="1600" alt="image" src="https://github.com/user-attachments/assets/81379950-2f5a-4d87-b866-134ead780242" />
 
   **TABULATION:**
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/37fa4940-a624-4c43-a395-1743a44bd749" />
 
 **LT-SPICE Tool:PROCEDURE:**
 •	Double click on LT-Spice icon.
