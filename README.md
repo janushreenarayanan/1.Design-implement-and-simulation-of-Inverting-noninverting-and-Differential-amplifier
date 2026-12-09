@@ -1,7 +1,7 @@
 # 1.Design-implement-and-simulation-of-Inverting-noninverting-and-Differential-amplifier
 
 **AIM:**
-To design , implement and simulate  an inverting, non- inverting and differential amplifiers
+To design , implement and simulate  an inverting, non- inverting and differential amplifiers 
 
 **APPARATUS  and SOFTWARE REQUIRED:**
 S.No	Name of the Apparatus	Range	Quantity
